@@ -1,6 +1,6 @@
 # Hi, I'm Roman Barakhvostov
 
-**Senior Frontend Developer** · 6 years of building production React & Vue apps with TypeScript
+**Senior Frontend Developer** · 6 years of building production React, Next.js and Vue apps
 
 [![CV](https://img.shields.io/badge/CV-Google%20Docs-4285F4?style=for-the-badge&logo=googledocs&logoColor=white)](https://docs.google.com/document/d/1AP7TpCCPRSRzq7rLYZB_LqprTkc2fPbs/edit)
 [![Email](https://img.shields.io/badge/Email-rbarakhvostov%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:rbarakhvostov@gmail.com)
@@ -12,7 +12,8 @@
 ## About
 
 Senior frontend engineer focused on **performance**, **reliability**, and **developer experience**.  
-I ship production apps with **React**, **Next.js**, **Vue**, and **TypeScript** and focus on performance, reliability, and developer experience.
+I ship production apps with **React**, **Next.js**, **Vue**, and **TypeScript** and focus on performance, reliability, and developer experience. Also have a **strong mentoring background** (incl. RS School). Excited to contribute my skills to enhance user experience and elevate your projects.
+
 
 ---
 
