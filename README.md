@@ -2,10 +2,10 @@
 
 **Senior Frontend Developer** · 6 years of building production React, Next.js and Vue apps
 
-[![CV](https://img.shields.io/badge/CV-Google%20Docs-4285F4?style=for-the-badge&logo=googledocs&logoColor=white)](https://docs.google.com/document/d/1AP7TpCCPRSRzq7rLYZB_LqprTkc2fPbs/edit)
-[![Email](https://img.shields.io/badge/Email-rbarakhvostov%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:rbarakhvostov@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/rbarakhvostov)
-[![Telegram](https://img.shields.io/badge/Telegram-Message-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/rbarakhvostov)
+[![CV](https://img.shields.io/badge/CV-4285F4?style=flat-square&logo=googledocs&logoColor=white)](https://docs.google.com/document/d/1AP7TpCCPRSRzq7rLYZB_LqprTkc2fPbs/edit)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:rbarakhvostov@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/rbarakhvostov)
+[![Telegram](https://img.shields.io/badge/Telegram-26A5E4?style=flat-square&logo=telegram&logoColor=white)](https://t.me/rbarakhvostov)
 
 ---
 
