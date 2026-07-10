@@ -1,7 +1,7 @@
 <h1 align="center">Hi 👋, I'm Roman Barakhvostov</h1>
 <h3 align="center">Frontend developer | React developer</h3>
 <p>
-  Experienced Frontend React Developer with 5 years in the field, well-versed in TypeScript and JavaScript. In addition, have knowledge of Vue and React Native. Also have a strong   mentoring background. Excited to contribute my skills to enhance user experience and elevate your projects.
+  Experienced Frontend React Developer with 6 years in the field, well-versed in TypeScript and JavaScript. In addition, have knowledge of Vue and React Native. Also have a strong   mentoring background. Excited to contribute my skills to enhance user experience and elevate your projects.
 </p>
 
 <h3>
