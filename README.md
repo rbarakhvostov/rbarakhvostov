@@ -73,7 +73,7 @@ I ship production apps with **React**, **Next.js**, **Vue**, and **TypeScript** 
 
 | | |
 |---|---|
-| **CV** | [Google Docs](https://docs.google.com/document/d/1AP7TpCCPRSRzq7rLYZB_LqprTkc2fPbs/edit) |
+| **CV** | [https://roman-barakhvostov-cv.netlify.app](https://roman-barakhvostov-cv.netlify.app) |
 | **Email** | [rbarakhvostov@gmail.com](mailto:rbarakhvostov@gmail.com) |
 | **LinkedIn** | [linkedin.com/in/rbarakhvostov](https://linkedin.com/in/rbarakhvostov) |
 | **Telegram** | [t.me/rbarakhvostov](https://t.me/rbarakhvostov) |
