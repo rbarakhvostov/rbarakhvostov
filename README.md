@@ -11,8 +11,7 @@
 
 ## About
 
-Senior frontend engineer focused on **performance**, **reliability**, and **developer experience**.  
-I ship production apps with **React**, **Next.js**, **Vue**, and **TypeScript** and focus on performance, reliability, and developer experience. Also have a **strong mentoring background** (incl. RS School). Excited to contribute my skills to enhance user experience and elevate your projects.
+**Senior Frontend Developer** with over 6 years of hands-on experience in building high-quality user interfaces. Proficient in React, TypeScript, and JavaScript, with additional expertise in Next.js, Vue, and React Native. I actively leverage modern **AI-powered tools** (such as Claude Code, Cursor, GitHub Copilot, Kilo Code, DeepSeek, ChatGPT) to accelerate development workflows, improve code quality, and streamline debugging processes. Beyond development, I have extensive experience conducting technical interviews and participating in client and stakeholder presentations, effectively bridging the gap between technical implementation and business goals. I also have a strong background in mentoring and technical leadership, including active participation in the **RS School** (opens in a new tab) program. I am ready to apply my technical stack and expertise to drive the growth of your company's products.
 
 ---
 
