@@ -2,7 +2,7 @@
 
 **Senior Frontend Developer** · 6 years of building production React, Next.js and Vue apps
 
-[![CV](https://img.shields.io/badge/CV-4285F4?style=flat-square&logo=googledocs&logoColor=white)](https://roman-barakhvostov-cv.netlify.app/ru/)
+[![CV](https://img.shields.io/badge/CV-4285F4?style=flat-square&logo=googledocs&logoColor=white)](https://roman-barakhvostov-cv.netlify.app/ru)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:rbarakhvostov@gmail.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/rbarakhvostov)
 [![Telegram](https://img.shields.io/badge/Telegram-26A5E4?style=flat-square&logo=telegram&logoColor=white)](https://t.me/rbarakhvostov)
@@ -63,8 +63,11 @@
 ![Web Components](https://img.shields.io/badge/Web_Components-29ABE2?style=flat-square)
 
 ### AI Tools
+![Claude](https://img.shields.io/badge/claude-%23D97757.svg?style=for-the-badge&logo=claude&logoColor=white)
 ![Cursor](https://img.shields.io/badge/Cursor-000000?style=flat-square)
+![GitHub Copilot](https://img.shields.io/badge/GitHub%20Copilot-%238957E5.svg?style=for-the-badge&logo=githubcopilot&logoColor=white)
 ![Kilo Code](https://img.shields.io/badge/Kilo%20Code-7C3AED?style=flat-square)
+![DeepSeek](https://img.shields.io/badge/DeepSeek-%235786FE.svg?style=for-the-badge&logo=deepseek&logoColor=white)
 
 ---
 
