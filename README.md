@@ -2,7 +2,7 @@
 
 **Senior Frontend Developer** · 6 years of building production React, Next.js and Vue apps
 
-[![CV](https://img.shields.io/badge/CV-4285F4?style=flat-square&logo=googledocs&logoColor=white)](https://roman-barakhvostov-cv.netlify.app/ru)
+[![CV](https://img.shields.io/badge/CV-121211?style=flat-square&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA1MTIgNTEyIj48cmVjdCB4PSIxNiIgeT0iMTYiIHdpZHRoPSI0ODAiIGhlaWdodD0iNDgwIiByeD0iODgiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2ZmZiIgc3Ryb2tlLXdpZHRoPSI0NCIvPjxnIGZpbGw9IiNmZmYiPjxyZWN0IHg9IjEyMCIgeT0iMTUyIiB3aWR0aD0iMjcyIiBoZWlnaHQ9IjU2IiByeD0iMjgiLz48cmVjdCB4PSIxMjAiIHk9IjI1MiIgd2lkdGg9IjI3MiIgaGVpZ2h0PSI0MCIgcng9IjIwIi8+PHJlY3QgeD0iMTIwIiB5PSIzMzYiIHdpZHRoPSIxNjgiIGhlaWdodD0iNDAiIHJ4PSIyMCIvPjwvZz48L3N2Zz4K)](https://roman-barakhvostov-cv.netlify.app/ru/)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:rbarakhvostov@gmail.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/rbarakhvostov)
 [![Telegram](https://img.shields.io/badge/Telegram-26A5E4?style=flat-square&logo=telegram&logoColor=white)](https://t.me/rbarakhvostov)
